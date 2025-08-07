@@ -34,20 +34,37 @@ Además:
 ## 📦 Requisitos
 
 Solo necesitas tener Python 3 instalado. No dependencias externas, no problemas.
-
-```bash
 python3 --version
+
+-----
+## ¿Cómo usarlo?
+
+1. Desccarga el script: validador_url.py
+
+2. Ejecuta desde tu terminal.
+
+3. Ingresa una URL cuando se lo solicite el programa.
+
+4. ¡Listo! Recibirás un resultado claro.
 
 ---
 
-##  ¿Cómo usarlo?
+## 📢 Sobre el autor
 
-1. Descarga el script: vaidador_url.py
+👋 Victor Ignacio Carrera Gutierrez | Victor Glass.
 
-2. Ejecute desde tu terminal:
+Analista Junior en Ciberseguridad.
+Apasionado por crear herramientas educativas para compartir conocimiento y fomentar una cultura de seguridad digital.
 
-python validador_url.py
+## Curioso por naturaleza | Hacker Ético por elección.
 
-3. Ingrese una URL cuaando el programa se lo solicite
 
-4. ¡Listo! Recibiras un resultado claro:
+
+## Licencia
+
+Este proyecto es de uso libre y educativo.
+Si lo usas, hazlo con fines educativos y no maliciosos.
+
+
+
+
