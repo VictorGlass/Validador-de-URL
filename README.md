@@ -1,70 +1,66 @@
-# 🛡️ Validador de URLs Maliciosas en Python
+# 🛡️ URL Malware Analyzer
 
-¿Alguna vez te preguntaste si ese enlace que te llegó por correo o WhatsApp es seguro?  
-¡No más dudas! Este pequeño pero poderoso script en Python analiza URLs y detecta señales de alerta que podrían indicar una amenaza.
+A Python-based tool designed to analyze URLs and detect potential phishing or malicious patterns.
 
----
-
-## 🚀 ¿Qué hace este proyecto?
-
-Este script analiza cualquier URL que ingreses y:
-
-- ✅ Verifica si la estructura es válida.
-- ⚠️ Detecta elementos comunes en ataques de phishing.
-- 🧠 Evalúa si hay técnicas de evasión como múltiples subdominios.
-- 🔍 Te da un veredicto simple: ¿URL legítima o sospechosa?
-
-Ideal para estudiantes, analistas SOC, entusiastas del hacking ético o cualquier persona preocupada por su seguridad en línea.
-
----
-
-## 🎯 ¿Por qué es útil?
-
-En un mundo lleno de ciberataques, **una URL puede ser la puerta a un infierno digital**.  
-Este script te entrena para pensar como un analista y te muestra de forma simple qué debes observar.
-
-Además:
-
-- ✅ Es fácil de usar.
-- 🧠 Te introduce a conceptos básicos de Regex y parsing de URLs.
-- 🔐 Es una herramienta educativa para cualquier principiante en ciberseguridad.
-
----
-
-## 📦 Requisitos
-
-Solo necesitas tener Python 3 instalado. No dependencias externas, no problemas.
-python3 --version
-
------
-## ¿Cómo usarlo?
-
-1. Desccarga el script: validador_url.py
-
-2. Ejecuta desde tu terminal.
-
-3. Ingresa una URL cuando se lo solicite el programa.
-
-4. ¡Listo! Recibirás un resultado claro.
-
----
-
-## 📢 Sobre el autor
-
-👋 Victor Ignacio Carrera Gutierrez | Victor Glass.
-
-Analista Junior en Ciberseguridad.
-Apasionado por crear herramientas educativas para compartir conocimiento y fomentar una cultura de seguridad digital.
-
-## Curioso por naturaleza | Hacker Ético por elección.
+This project helps identify suspicious characteristics commonly used in phishing attacks, such as unusual structures, excessive subdomains, and deceptive formatting.
 
 
 
-## Licencia
+## 🧠 Description
 
-Este proyecto es de uso libre y educativo.
-Si lo usas, hazlo con fines educativos y no maliciosos.
+This tool evaluates a given URL and determines whether it may be legitimate or potentially malicious based on basic heuristic analysis.
+
+It is designed as a learning project to understand how attackers craft malicious links and how to detect them.
 
 
 
+## 🚀 Features
 
+- URL structure validation
+- Detection of common phishing patterns
+- Identification of suspicious subdomains
+- Simple risk classification (Legitimate / Suspicious)
+- Lightweight and easy to use
+
+
+
+## 🛠 Technologies
+
+- Python
+- Regular Expressions (Regex)
+- URL parsing
+
+
+
+## ▶️ Usage
+
+```bash
+python url_analyzer.py
+````
+
+## 📊 Example
+
+````
+Input: http://secure-login.paypal.verify-user.ru
+
+Result: Suspicious
+Reason: Multiple subdomains and misleading domain structure
+````
+
+## 🎯 Learning Outcome
+
+Through this project, I learned:
+- How phishing URLs are structured
+- Basic URL parsing techniques
+- Using regex for pattern detection
+- Identifying common indicators of malicious links
+
+
+## ⚠️ Ethical Use
+
+This tool is intended for educational purposes only.
+
+It should not be used for unauthorized testing or malicious activities.
+
+## 👤 Author
+Victor Carrera
